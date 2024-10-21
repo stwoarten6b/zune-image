@@ -31,14 +31,18 @@ app.use(cookieParser());
 // cors middleware
 const whitelist = [
   'http://localhost:3000',
-  
+  '*',
 ];
 
 const corsOptions: cors.CorsOptions = {
   credentials: true,
   origin: whitelist,
 };
-app.use(cors(corsOptions));
+// app.use(cors(corsOptions));
+app.get('/', (req, res) => {
+  res.send('BE is running');
+})
+app.use(cors());
 // router middleware
 app.use('/api', nft);
 
