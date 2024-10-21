@@ -29,4 +29,5 @@ const nftCacheSchema: mongoose.Schema = new mongoose.Schema(
 
 //
 
-export = mongoose.model('NftCache', nftCacheSchema);
+const NftData = mongoose.model('NftCache', nftCacheSchema);
+export default NftData;
