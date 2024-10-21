@@ -5,19 +5,24 @@ import mongoose from 'mongoose';
 
 const nftCacheSchema: mongoose.Schema = new mongoose.Schema(
   {
-    cacheType: {
+    wallet: {
       type: String,
       required: true,
     },
-    mint: {
+    mintAddress: {
       type: String,
       required: true,
       unique: true,
     },
-    data: {
-      type: Object,
+    position: {
+      type: String,
       required: true,
     },
+    status: {
+      type: Boolean,
+      required: true,
+      default: true
+    }
   },
   { timestamps: true }
 );

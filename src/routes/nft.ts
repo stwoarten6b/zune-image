@@ -1,8 +1,8 @@
 import express from 'express';
-import { neverListedNFTs } from '../controllers/nftController';
+import { mintNft } from '../controllers/nftController';
 
 const router = express.Router();
 
-router.route('/nft/getListedPerdio').get((req, res) => {});
+router.route('/nft/mint').post(mintNft);
 
 export = router;
