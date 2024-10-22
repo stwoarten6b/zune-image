@@ -1,6 +1,5 @@
 import { Request, Response } from "express";
 import NftData from "../models/nftCache";
-import { findSourceMap } from "module";
 
 export const mintNft = async (req: Request, res: Response) => {
   try {
