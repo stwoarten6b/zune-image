@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "a backend api for ...",
   "main": "index.js",
+  "engines": {
+    "node": ">=18.19.1"
+  },
   "scripts": {
     "precommit": "yarn lint",
     "prebuild": "yarn lint --fix",
