@@ -1,7 +1,7 @@
 {
     "apps": [
       {
-        "name": "my-custom-app",  
+        "name": "uranusbackend",  
         "script": "yarn",
         "args": "start dev",      
         "watch": true,            
