@@ -1,0 +1,13 @@
+{
+    "apps": [
+      {
+        "name": "my-custom-app",  
+        "script": "yarn",
+        "args": "start dev",      
+        "watch": true,            
+        "env": {
+          "NODE_ENV": "development" 
+        }
+      }
+    ]
+  }
