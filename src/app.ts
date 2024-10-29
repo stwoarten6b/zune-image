@@ -42,7 +42,7 @@ const corsOptions: cors.CorsOptions = {
 app.get('/', (req, res) => {
   res.send('BE is running');
 })
-app.use(cors());
+app.use(cors(corsOptions));
 // router middleware
 app.use('/api', nft);
 

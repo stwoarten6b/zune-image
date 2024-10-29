@@ -18,6 +18,39 @@ const nftCacheSchema: mongoose.Schema = new mongoose.Schema(
       type: String,
       required: true,
     },
+    innerMetadata: {
+      type: Object,
+    },
+    name: {
+      type: String,
+      required: true
+    },
+    symbol: {
+      type: String,
+      required: true
+    },
+    uri: {
+      type: String,
+    },
+    creator: {
+      type: Array,
+    },
+    tokenStandard: {
+      type: Number,
+      required: true
+    },
+    collection: {
+      type: Object
+    },
+    updateAuthority: {
+      type: String,
+    },
+    mintAuthority: {
+      type: String,
+    },
+    freezeAuthority: {
+      type: String
+    },
     status: {
       type: Boolean,
       required: true,

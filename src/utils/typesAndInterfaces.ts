@@ -26,3 +26,22 @@ export const createResponse = <T>(
   }
   return { success, data };
 };
+
+export interface Creator {
+  address: string;
+  verified: boolean;
+  share: number;
+}
+
+export interface Collection {
+  key: string;
+  address: string;
+  verified: boolean;
+}
+
+export interface Metadata {
+  name: string;
+  symbol: string;
+  description: string;
+  image: string;
+}
