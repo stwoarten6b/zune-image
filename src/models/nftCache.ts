@@ -39,7 +39,7 @@ const nftCacheSchema: mongoose.Schema = new mongoose.Schema(
       type: Number,
       required: true
     },
-    collection: {
+    nftCollection: {
       type: Object
     },
     updateAuthority: {
